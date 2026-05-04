@@ -7,4 +7,4 @@ def dark_spell_allowed_ingredients() -> list[str]:
 
 def dark_spell_record(spell_name: str, ingredients: str) -> str:
 
-    return f"{spell_name}: {validate_ingredients(ingredients)}"
+    return f"{spell_name} ({validate_ingredients(ingredients)})"

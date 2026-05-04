@@ -1,3 +1,8 @@
 from alchemy import elements
 
-elements.create_air()
+print("=== Alembic 3 ===")
+print(
+        "Accessing alchemy/elements.py using ’from ... import ...’"
+        "\nstructure"
+    )
+print("Testing create_air:", elements.create_air())
