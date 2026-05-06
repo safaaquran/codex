@@ -1,4 +1,4 @@
-import alchemy  # noqa: F401
+import alchemy
 
 print("Accessing the alchemy module using ’import alchemy’")
 print("Testing create_air :", alchemy.create_air())
